@@ -1,0 +1,9 @@
+﻿@model IEnumerable<Category>
+
+<h2>Categories</h2>
+<a asp-action="Create">Add Category</a>
+
+@foreach (var item in Model)
+{
+    <p>@item.Name</p>
+}

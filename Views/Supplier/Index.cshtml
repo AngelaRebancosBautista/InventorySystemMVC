@@ -1,0 +1,9 @@
+﻿@model IEnumerable<Supplier>
+
+<h2>Suppliers</h2>
+<a asp-action="Create">Add Supplier</a>
+
+@foreach (var item in Model)
+{
+    <p>@item.Name - @item.Contact</p>
+}
